@@ -1,0 +1,88 @@
+23:49:13.158 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+23:49:14.223 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+23:49:14.227 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+23:49:16.515 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+23:49:16.558 [main] INFO  testCases.TC001_AccountRegistrationTest - ***finished testcase***
+23:49:23.842 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+23:49:25.507 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****
+15:33:25.956 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:33:26.609 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:33:59.444 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:33:59.690 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:34:39.249 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:34:39.549 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:35:09.860 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:35:10.243 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:35:54.096 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:35:54.333 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:42:10.570 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:42:10.807 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:46:44.848 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:46:45.296 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:47:08.459 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\crossbrowsertesting.xml"
+15:47:09.416 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\crossbrowsertesting.xml
+
+15:48:52.800 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+15:48:53.622 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+15:48:54.368 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+15:48:54.371 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+15:48:55.549 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+15:48:55.567 [main] INFO  testCases.TC001_AccountRegistrationTest - ***finished testcase***
+15:49:10.990 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:49:11.229 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:50:14.599 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+15:50:14.831 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+15:52:57.434 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml"
+15:52:57.730 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml
+
+15:53:42.901 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml"
+15:53:43.135 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml
+
+15:54:18.783 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml"
+15:54:19.031 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml
+
+15:55:09.448 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\test-output\testng-failed.xml"
+15:55:09.494 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\test-output\testng-failed.xml"
+15:55:09.721 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\test-output\testng-failed.xml
+
+15:55:09.823 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\test-output\testng-failed.xml
+
+15:55:10.433 [main] ERROR org.testng.reporters.jq.Main - C:\Users\TL\eclipse-workspace\OpenKartFramework\test-output\jquery-3.6.0.min.js
+java.nio.file.FileAlreadyExistsException: C:\Users\TL\eclipse-workspace\OpenKartFramework\test-output\jquery-3.6.0.min.js
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:87)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:234)
+	at java.base/java.nio.file.spi.FileSystemProvider.newOutputStream(FileSystemProvider.java:482)
+	at java.base/java.nio.file.Files.newOutputStream(Files.java:227)
+	at java.base/java.nio.file.Files.copy(Files.java:3140)
+	at org.testng.reporters.jq.Main.generateReport(Main.java:95)
+	at org.testng.TestNG.generateReports(TestNG.java:1160)
+	at org.testng.TestNG.run(TestNG.java:1085)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)

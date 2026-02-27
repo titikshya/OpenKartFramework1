@@ -1,0 +1,59 @@
+16:00:11.654 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml"
+16:00:12.295 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml
+
+16:03:32.689 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml"
+16:03:32.929 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml
+
+16:04:13.997 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml"
+16:04:14.243 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testnggrouping.xml
+
+16:04:21.842 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+16:04:23.382 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****
+17:04:56.276 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testngListner.xml"
+17:04:56.828 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testngListner.xml
+
+17:05:09.595 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+17:05:09.948 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+17:05:11.073 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+17:05:11.075 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+17:05:13.758 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+17:05:13.828 [main] INFO  testCases.TC001_AccountRegistrationTest - ***finished testcase***
+17:05:25.069 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+17:05:27.969 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****
+17:07:29.854 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testngListner.xml"
+17:07:30.157 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testngListner.xml
+
+17:07:39.831 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+17:07:40.031 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+17:07:40.883 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+17:07:40.886 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+17:07:42.735 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+17:07:53.002 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+17:07:55.655 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****
+17:11:33.804 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testngListner.xml"
+17:11:34.411 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testngListner.xml
+
+17:11:41.924 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+17:11:42.055 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+17:11:43.316 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+17:11:43.321 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+17:11:45.960 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+17:11:53.069 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+17:11:55.122 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****
+16:51:32.206 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml"
+16:51:32.910 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework\testng.xml
+
+16:51:43.788 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+16:51:43.908 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+16:51:44.836 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+16:51:44.842 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+16:51:47.191 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+16:51:56.555 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+16:51:58.233 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****

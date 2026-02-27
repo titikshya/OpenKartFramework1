@@ -1,0 +1,54 @@
+2026-02-26 22:33:42 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 22:34:02 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testnggrouping.xml
+
+2026-02-26 22:38:31 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 22:39:10 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 22:43:18 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 23:04:54 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 23:06:05 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\crossbrowsertesting.xml
+
+2026-02-26 23:08:30 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 23:08:42 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+2026-02-26 23:08:43 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+2026-02-26 23:08:43 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+2026-02-26 23:08:43 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+2026-02-26 23:08:45 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+2026-02-26 23:08:55 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+2026-02-26 23:09:42 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 23:09:50 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+2026-02-26 23:09:51 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+2026-02-26 23:09:52 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+2026-02-26 23:09:52 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+2026-02-26 23:09:53 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+2026-02-26 23:09:53 [main] INFO  testCases.TC001_AccountRegistrationTest - ***finished testcase***
+2026-02-26 23:10:04 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+2026-02-26 23:11:34 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\crossbrowsertesting.xml
+
+2026-02-26 23:12:01 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\TL\eclipse-workspace\OpenKartFramework1\testng.xml
+
+2026-02-26 23:12:14 [main] INFO  testCases.TC001_AccountRegistrationTest - ***Execution Started***
+2026-02-26 23:12:14 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Myaccount
+2026-02-26 23:12:15 [main] INFO  testCases.TC001_AccountRegistrationTest - clicked on Register Link
+2026-02-26 23:12:15 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Cutomer Details....
+2026-02-26 23:12:16 [main] INFO  testCases.TC001_AccountRegistrationTest - validating expected msg...
+2026-02-26 23:12:17 [main] INFO  testCases.TC001_AccountRegistrationTest - ***finished testcase***
+2026-02-26 23:12:28 [main] INFO  testCases.TC002_LoginTest - ****Starting cases****
+2026-02-26 23:12:30 [main] INFO  testCases.TC002_LoginTest - ****Ending cases****
